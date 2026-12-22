@@ -1,6 +1,7 @@
 # uav_deploy
 micoAir + grad-nav
 
+## MicoAir  
 nbpi的ip:192.168.2.58
 
 启动相机节点  
@@ -26,4 +27,9 @@ ros2 launch realsense2_camera mvd35_d430_launch.py \
     pointcloud.ordered_pc:=false \
     align_depth.enable:=true \
     publish_tf:=true
-```
+```  
+
+## Grad-Nav  
+- [x] 3DGS构建实验室场景  
+- [x] 自定义场景+自定义任务，训练策略模型  
+- [x] 仿真与实物部署  
